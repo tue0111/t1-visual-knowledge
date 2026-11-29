@@ -23,14 +23,17 @@ Ba tầng (mindset, knowledge, workflow) và các lớp mỏng tra khi cần:
 | Không gian và dàn cảnh | `system/12_SPACE_AND_STAGING.md` | 8 thiết bị không gian (trục lùi, khung cửa, mượn cảnh, hành lang cột, hiên sâu, giếng trời, lớp bán trong, mặt phản chiếu), nơi chốn và trang phục Việt, hai người đối nhau, cảnh thật hay cảnh dựng, người trong nơi của họ; chưa thử ảnh |
 | Thế giới và lối kể | `system/13_WORLD_AND_TELLING.md` | ba câu hỏi của bối cảnh, giữ một nơi chốn qua nhiều khung, vật mang chuyện ba trạng thái, vết mòn có nguyên nhân, màu để dành, mốc thời kỳ, bảy lối kể cho album, cảm xúc bằng thân; chưng từ kho phim `film-craft`, chưa thử ảnh |
 | Lớp sâu và thị sai | `system/14_DEPTH_AND_PARALLAX.md` | mười dấu sâu, bản đồ lớp, sáu chìa sáng (không mặc định nền tối), tám dạng không khí, đỉnh tương phản, mười lăm phép thị sai đóng băng, bảng xoay chống lối mòn (skill `t1-depth-layers`, ví dụ `examples/I_depth_layers.txt`) |
-| Ví dụ sáng tạo | `examples/creative/` | hai phiếu album mẫu: G biến tấu (nhuộm chàm, keyword), H loại hình vắng người (ghế nhựa vỉa hè, văn xuôi ngắn); chưa sinh ảnh |
+| Tối giản | `system/15_MINIMALISM.md` | khoảng trống làm chủ thể, số đo và ngưỡng soát từ 12 ảnh mẫu, năm kiểu bố cục, trọng lượng thị giác, bảng màu, mười hai động cơ ý niệm, chặn model lấp khoảng trống, khi đem làm clip (skill `t1-minimalism`, tool `tools/minimal_measure.py`) |
+| Ví dụ sáng tạo | `examples/creative/` | ba phiếu album mẫu: G biến tấu (nhuộm chàm, keyword), H loại hình vắng người (ghế nhựa vỉa hè, văn xuôi ngắn), J một màu đi qua (một chấm đỏ trong khoảng trống Việt, văn xuôi ngắn); chưa sinh ảnh |
 | Khuôn | `system/04_TEMPLATES.md`, `examples/` | khuôn 3 phần, brand, 5 ví dụ đầy đủ (D: ánh sáng ngược xuyên khói; I: sáu khung sáu thế giới cho lớp sâu và thị sai) |
 | Thực chiến | `system/LEARNINGS.md` | lỗi đã thấy trên ảnh thật; lớn dần theo thời gian |
 
 ## Dùng
 
 - **Codex:** mở repo, `AGENTS.md` tự nạp. Đưa ý tưởng ảnh.
-- **Claude Code:** `CLAUDE.md` trỏ về `AGENTS.md`; skill `.claude/skills/t1-visual-prompt` tự kích hoạt khi xin prompt ảnh; skill `.claude/skills/t1-creative-album` kích hoạt khi xin album mở hoặc yêu cầu sáng tạo; skill `.claude/skills/t1-atmosphere-devices` thêm vào khi cần không khí, che mặt, chuyển động.
+- **Claude Code:** `CLAUDE.md` trỏ về `AGENTS.md`; skill `.claude/skills/t1-visual-prompt` tự kích hoạt khi xin prompt ảnh; skill `.claude/skills/t1-creative-album` kích hoạt khi xin album mở hoặc yêu cầu sáng tạo; skill `.claude/skills/t1-atmosphere-devices` thêm vào khi cần không khí, che mặt, chuyển động; skill `.claude/skills/t1-minimalism` thêm vào khi brief tối giản, khoảng trống.
+
+Soát bố cục tối giản của ảnh đã sinh (cần `opencv-python`, `numpy`): `python tools/minimal_measure.py <thư mục ảnh> --sheet out.jpg`.
 - **Chat khác (ChatGPT, Claude.ai):** dán `AGENTS.md` + `system/01`, `03`, `LEARNINGS` làm ngữ cảnh; tra `02` khi cần.
 
 Kiểm luật cứng của một prompt (chỉ cần Python 3.9+, không thư viện ngoài):
