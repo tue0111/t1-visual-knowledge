@@ -1,5 +1,13 @@
 # CHANGELOG
 
+## v3.5.0 — 2026-11-29
+- Thêm `system/15_MINIMALISM.md`, nhiếp ảnh tối giản: khoảng trống là chất liệu, không phải chỗ thiếu (mu, lối một góc, đảo quy tắc Hitchcock; có trang sách `film-library`); số đo từ 12 ảnh mẫu Tuệ gửi (khoảng trống 55–98%, chân trời 0,70–0,91 hoặc 0,23–0,46, bão hoà ≤ 0,53, tương phản ≤ 0,25) và ngưỡng soát; năm kiểu bố cục (trời mênh mông, mặt tường, đất cuộn, dải ngang, chia khung); vật nhỏ thắng khung bằng trọng lượng thị giác (màu bù, mép sắc, bóng, hướng mở vào khoảng trống, đôi và lặp); sáu bảng màu; chìa sáng hợp với tối giản; **mười hai động cơ ý niệm** M1–M12 và lối mòn riêng (mọi thứ trôi về tường pastel Địa Trung Hải); bảng chặn model lấp khoảng trống; thứ tự câu và câu mẫu tiếng Trung; album tối giản; khi đem làm clip. Ảnh mẫu không đưa vào repo. Chưa thử ảnh.
+- Skill mới `.claude/skills/t1-minimalism/`: 10 bước.
+- Tool mới `tools/minimal_measure.py`: đo khoảng trống, chân trời, bão hoà, tương phản, bảng màu; in PASS hoặc XEM theo ngưỡng; xuất ảnh tổng hợp có đánh dấu. Cần `opencv-python`, `numpy`. Chạy trên 12 ảnh mẫu: 10 PASS, 2 XEM.
+- Ví dụ mới `examples/creative/J_mot_vat_mot_troi.md`: album "Một chấm đỏ", một màu đi qua sáu khoảng trống Việt Nam, hai prompt văn xuôi ngắn.
+- Phần phim tối giản (máy khoá, một chuyển động, khép bằng khung lặp lại khung mở) viết ở repo `code-motion-video-skill`, `skills/film-craft/references/minimal-film.md`.
+- `AGENTS.md`, `README.md`: thêm dòng `15`. Thứ tự quyền: lớp mỏng là `05–15`.
+
 ## v3.4.0 — 2026-11-12
 - Thêm `system/14_DEPTH_AND_PARALLAX.md`, chỗ ghép của `07`, `11`, `12`, viết theo nguyên tắc **không có mặc định** (chiều sâu không thuộc về nền tối, khói, một kiểu người hay một góc máy): mười dấu sâu của ảnh tĩnh; bản đồ lớp L0 đến L4 và ba luật (có khe, kề nhau khác ít nhất hai trong sáu thứ, so le theo một thuộc tính); **sáu chìa sáng** (tối ngược sáng, sáng trắng, nắng gắt, sáng đều bằng màu, đêm nhiều màu đèn, phẳng có chủ đích); tám dạng không khí; bốn loại tương phản và một đỉnh; **mười lăm phép thị sai đóng băng** P1 đến P15 trong bốn nhóm (hai chỗ nhìn, tỷ lệ, mặt phẳng thành khối, bóng và khúc xạ); **bảng xoay bảy trục chống lối mòn**; chuẩn bị ảnh cho clip; quy trình và bảng năm dòng; cặp xung đột; trạng thái thử.
 - Đã thử 11 ảnh qua Codex CLI (hai đợt, 1 ảnh mỗi khung), ghi ở `LEARNINGS.md` và `14` §11. Đạt: mảnh gương, bóng phản chiếu lệch, sương trắng, sâu bằng màu, bóng làm việc khác, kính vừa soi vừa xuyên, sân khấu giấy. Đạt một phần: tranh tràn ra phòng, khúc xạ qua cốc. Không thấy tác dụng: chép câu luật lớp vào cảnh đã đủ lớp. Đợt một 5/5 ảnh ra nền tối vì 母版锁 khoá tông; đợt hai bỏ khoá thì 6/6 thoát.
