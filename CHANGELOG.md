@@ -1,5 +1,9 @@
 # CHANGELOG
 
+## v3.5.1 — 2026-11-30
+- `system/15_MINIMALISM.md` thêm §13 "Tối giản phi thực tế": bốn ý tư duy bổ sung (cái không mới dùng được, 間 là cả thời gian, ánh sáng là vật liệu, cái cao cả); thang mức 0–4 từ tối đa có trật tự tới một đốm; bảng cảm xúc của khoảng trống (bình yên, cô đơn, cao cả); bẫy model đã thấy ở bộ galaxy; hậu kỳ chung một bộ. §12 thêm hai dòng trạng thái.
+- `LEARNINGS.md`: một dòng bộ galaxy 2026-11-30.
+
 ## v3.5.0 — 2026-11-29
 - Thêm `system/15_MINIMALISM.md`, nhiếp ảnh tối giản: khoảng trống là chất liệu, không phải chỗ thiếu (mu, lối một góc, đảo quy tắc Hitchcock; có trang sách `film-library`); số đo từ 12 ảnh mẫu Tuệ gửi (khoảng trống 55–98%, chân trời 0,70–0,91 hoặc 0,23–0,46, bão hoà ≤ 0,53, tương phản ≤ 0,25) và ngưỡng soát; năm kiểu bố cục (trời mênh mông, mặt tường, đất cuộn, dải ngang, chia khung); vật nhỏ thắng khung bằng trọng lượng thị giác (màu bù, mép sắc, bóng, hướng mở vào khoảng trống, đôi và lặp); sáu bảng màu; chìa sáng hợp với tối giản; **mười hai động cơ ý niệm** M1–M12 và lối mòn riêng (mọi thứ trôi về tường pastel Địa Trung Hải); bảng chặn model lấp khoảng trống; thứ tự câu và câu mẫu tiếng Trung; album tối giản; khi đem làm clip. Ảnh mẫu không đưa vào repo. Chưa thử ảnh.
 - Skill mới `.claude/skills/t1-minimalism/`: 10 bước.

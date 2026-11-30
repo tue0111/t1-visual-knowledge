@@ -19,6 +19,7 @@ Không dùng khi: ảnh cần chiều sâu nhiều lớp (`14`), cần không kh
 | Viết prompt | §9 |
 | Làm album tối giản | §10 |
 | Đem ảnh làm clip | §11 |
+| Tối giản phi thực tế: vũ trụ, người trôi, phi thời gian, cô đơn | §13 |
 
 ---
 
@@ -189,3 +190,48 @@ Chi tiết nằm ở repo phim `code-motion-video-skill`, `skills/film-craft/ref
 | Động cơ M1–M12 | UNTESTED | |
 | Bản địa hoá M12 giữ được chất tối giản | UNTESTED | rủi ro: danh từ Việt kéo thêm chi tiết (chợ, người, chữ) |
 | Prompt MJ tiếng Anh cùng luật | chưa chạy | bộ 24 prompt tiếng Anh nằm ở thư mục dự án Minimalism (ngoài repo); có kết quả thì ghi `LEARNINGS.md` |
+| §13 bẫy vũ trụ | **ĐÃ THẤY** 2026-11-30, GPT Image, 1 ảnh/khung | bộ galaxy 6 ảnh; xem `LEARNINGS.md` |
+| §13 thang mức 0–4, bảng cảm xúc | UNTESTED | |
+
+## §13. Tối giản phi thực tế: vũ trụ, người trôi, phi thời gian
+
+§1–§11 viết cho tối giản đời thực (trời, tường, cát). Mục này cho làn **phi thực tế**: một mảnh đời sống nhỏ giữa một cấu trúc sáng khổng lồ. Thêm vào từ bộ galaxy 2026-11-30.
+
+**Bốn ý tư duy bổ sung cho §1** [nghề]:
+1. **Cái "không" mới dùng được** (Đạo Đức Kinh, chương 11: bình, bánh xe, căn phòng). Trước khi để trống, trả lời khoảng trống này chứa gì: ánh sáng loang, sương, nước lặng, bóng đen sâu, thời gian. Không trả lời được là trống chết.
+2. **間 vừa là không gian vừa là quãng thời gian.** Khoảng trống trong khung đọc như một quãng lặng. Muốn "phi thời gian" thì cho khoảng trống chứa dấu thời gian: vệt phơi sáng dài, bụi treo, nước không gợn. Phông chảy, người đứng yên: hai thang thời gian trong một khung.
+3. **Ánh sáng là vật liệu** (trường phái Light and Space). Galaxy, cột sáng, vòng cung là **vật thể**: có mép, độ dày, che được thứ sau nó. Viết như viết một vật.
+4. **Cái cao cả.** Người cực nhỏ trước cái vô hạn sinh ra vừa sợ vừa say. Người là thước đo, không phải chủ thể.
+
+**Thang mức** (đếm loại vật, không tính người; một điểm vào ở mọi mức):
+
+| Mức | Loại vật | Gần đen / trống | Người | Ví dụ bộ galaxy |
+|---|---|---|---|---|
+| 0 Tối đa có trật tự | 3–4, phần dày là một mô-đun lặp | ≥ 30% | 0,5–1% | cầu Ô Thước nối hai bờ; tông môn trên tảng đá trôi |
+| 1 Hai thế giới | 2–3, nối bằng một đường nối vật lý | 40–50% | 1–3% | thác sao rơi xuống hẻm |
+| 2 Mảnh đời ≤ 1/3 | 1 cụm sinh hoạt + 1 cấu trúc sáng | 50–65% | 1–2% | ghế trên hồ muối; trạm chờ xe trôi |
+| 3 Một vật, một ánh | 1 vật + 1 nguồn sáng | 65–80% | ~1% | chiếu ngủ dưới cột sáng; ghế trống và dấu chân |
+| 4 Một đốm | gần như không | 80–90% | `人物渺小如尘` | một đốm đèn dầu, dải sáng gần tắt |
+
+Muốn dày lên thì **nhân mô-đun** (thêm cột sáng, thêm bóng tròn), không thêm loại vật mới. Bảng màu ba phần: một trung tính lớn (đen ngả teal), một dải tán sắc nhạt (cam, coban chỉ ở mép), một điểm ấm nhỏ (đèn, lửa).
+
+**Cảm xúc của khoảng trống** [suy luận]:
+
+| Cảm xúc | Dấu nhìn thấy | Viết |
+|---|---|---|
+| Bình yên | người làm việc vặt thản nhiên; đồ vật vẫn hoạt động như ở nhà | `神态平静`, `灯笼亮着`, `炉火正旺` |
+| Cô đơn | một vật chỉ ra sự vắng mặt; ánh sáng không với tới người; người quay về hư không, đặt ở mép khung | `对面一把空椅子`, `光照不到她`, `面朝纯黑虚空` |
+| Cao cả | người ngước nhìn, cấu trúc sáng ≥ 2/3 khung | `仰望`, `占画面三分之二以上` |
+
+**Bẫy model đã thấy** (GPT Image, 2026-11-30):
+
+| Bẫy | Sửa |
+|---|---|
+| `星河`, `星云`, `橙` ra tranh vũ trụ wallpaper: tinh vân lửa, sợi cam bão hoà, sao dày | tả như hiện tượng ống kính: `一道巨大弯曲的长曝光光带，像镜头中被拉长的光，柔焦低饱和，白色光芯为主体，边缘只有淡淡的橙与钴蓝色散，光带外是纯黑虚空，星点稀少`; negative `星云，火焰状纹理，高饱和，太空壁纸，数字绘画` |
+| Vệt sao mảnh đều như "warp speed", ra ảnh thật chứ không ảo | `宽阔柔和`, `非细线`; negative `细线星轨` |
+| Người to, thấy mặt nghiêng, ra chất ảnh thời trang | `广角远景` + `人物仅占画面约1%` + `看不清面容`; negative `面部特写` |
+| `残影` thành 3–4 cơ thể trắng phát sáng xếp hàng như hồn ma | bỏ `残影`; dùng `一道连续的淡淡光迹，不是人形` hoặc `周围光尘向上飘升，与下沉方向相反`; negative `残影人形，重复人物，白色发光人体` |
+| Người rơi trắng nhợt như ma-nơ-canh, tư thế vặn | `穿深色宽松衣服`, `整体是暗色剪影`, `身体完全放松` |
+| Vật trôi mà model thêm đất, chân trời [giả thuyết] | `无地面无地平线` đặt ở đầu prompt |
+
+**Hậu kỳ** [đã thấy, 6 ảnh]: grade chung một bộ: giảm bão hoà mạnh hơn ở điểm đã gắt, đen nâng rất nhẹ ngả teal-olive, vùng sáng nén mềm ngả hồng đào, quầng ấm nhẹ quanh lõi sáng, S-curve nhẹ, vignette mềm, làm mịn rất nhẹ. Không hạt, không làm nét, không ép sáng.
